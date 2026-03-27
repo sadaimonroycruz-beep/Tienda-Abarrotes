@@ -1,0 +1,125 @@
+/* ===== RESET ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6fb;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    border-radius: 0 0 12px 12px;
+    background: linear-gradient(135deg, #8b295f, #c51a75) !important;
+}
+
+/* TEXTO NAVBAR */
+.navbar .navbar-brand,
+.navbar .text-light {
+    font-weight: 600;
+}
+
+/* ===== DASHBOARD CONTENEDOR ===== */
+.container {
+    animation: fadeIn 0.6s ease;
+}
+
+/* ===== TARJETAS PRINCIPALES ===== */
+.card {
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== TARJETAS DE ESTADÍSTICAS ===== */
+.card-stat {
+    color: white;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.card-stat h5 {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.card-stat h3 {
+    font-weight: bold;
+}
+
+/* COLORES TARJETAS */
+.bg-rosa {
+    background: linear-gradient(135deg, #8b295f, #c51a75);
+}
+
+.bg-azul {
+    background: linear-gradient(135deg, #2f5fa7, #1e3f73);
+}
+
+.bg-verde {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+}
+
+.bg-naranja {
+    background: linear-gradient(135deg, #ff7a18, #ffb347);
+}
+
+/* ===== PRODUCTOS ===== */
+.card img {
+    border-radius: 16px 16px 0 0;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* PRECIO */
+.card p {
+    font-weight: bold;
+    color: #8b295f;
+}
+
+/* BOTONES */
+.btn-primary {
+    background: linear-gradient(135deg, #8b295f, #c51a75);
+    border: none;
+    border-radius: 20px;
+    padding: 8px 20px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #6e204a, #a0145f);
+}
+
+/* BOTÓN GENERAL */
+.btn-light {
+    border-radius: 20px;
+}
+
+/* ===== TEXTO ===== */
+h3, h4 {
+    color: #333;
+    font-weight: 600;
+}
+
+/* ===== ALERTA BONITA ===== */
+.alert-info {
+    border-radius: 12px;
+    background: #eef3ff;
+    border: none;
+    color: #333;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
